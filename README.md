@@ -68,4 +68,20 @@ ai-mood-dj/
 ```bash
 git clone https://github.com/YOUR_USERNAME/ai-mood-dj.git
 cd ai-mood-dj
+```
+## 2.Install Dependencies
+```
+pip install -r requirements.txt
+```
+## 3.Add Your Spotify API Credentials 
+### Replace in ai_mood_dj.py:
+```
+client_id="YOUR_CLIENT_ID"
+client_secret="YOUR_CLIENT_SECRET"
+```
+### Create credentials at: Spotify Developer Dashboard
+## 4. Run the App
+```
+python ai_mood_dj.py
+```
 
