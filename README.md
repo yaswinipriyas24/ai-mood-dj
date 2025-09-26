@@ -37,6 +37,7 @@ Built with OpenCV, TensorFlow, and Spotify API.
 
 ---
 
+
 ## 📂 Project Structure
 
 ai-mood-dj/
@@ -66,7 +67,7 @@ ai-mood-dj/
 
 ### 1. Clone the Repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-mood-dj.git
+git clone https://github.com/yaswinipriyas24/ai-mood-dj.git
 cd ai-mood-dj
 ```
 ## 2.Install Dependencies
